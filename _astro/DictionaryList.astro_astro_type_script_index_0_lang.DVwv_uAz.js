@@ -1,1 +1,0 @@
-import{t as e}from"./dictionary-ui.B6LSh5J0.js";for(let t of document.querySelectorAll(`[data-dictionary]`))e(t);
