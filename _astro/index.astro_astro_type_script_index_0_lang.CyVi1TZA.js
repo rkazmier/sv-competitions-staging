@@ -1,1 +1,0 @@
-import{t as e}from"./admin-users-ui.B7M84nFM.js";e(document.querySelector(`[data-user-card]`));
