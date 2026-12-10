@@ -1,0 +1,1 @@
+import{n as e}from"./orders-admin-ui.C6E5C6nN.js";var t=document.querySelector(`[data-orders]`);t&&e(t);
