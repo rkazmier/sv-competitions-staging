@@ -1,1 +1,0 @@
-import{r as e}from"./account-ui.CsRT1_kN.js";e();
