@@ -1,0 +1,1 @@
+import{r as e}from"./offer-ui._UkowlA-.js";var t=document.querySelector(`[data-payment]`);t&&e(t);
