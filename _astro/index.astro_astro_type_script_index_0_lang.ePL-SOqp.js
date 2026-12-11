@@ -1,0 +1,1 @@
+import{t as e}from"./offer-ui.CzA0jcGJ.js";import{t}from"./opening-hours-ui.BY4CztgS.js";var n=document.querySelector(`[data-offer]`);n&&e(n);var r=document.querySelector(`[data-opening-hours]`);r&&t(r);
