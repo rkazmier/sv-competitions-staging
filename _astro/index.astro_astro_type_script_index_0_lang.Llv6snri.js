@@ -1,1 +1,0 @@
-import{n as e}from"./opening-hours-ui.Bm2yrfBM.js";var t=document.querySelector(`[data-opening-hours]`);t&&e(t);
