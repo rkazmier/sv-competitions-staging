@@ -1,1 +1,0 @@
-import{n as e}from"./orders-admin-ui.unCqutFe.js";var t=document.querySelector(`[data-orders]`);t&&e(t);

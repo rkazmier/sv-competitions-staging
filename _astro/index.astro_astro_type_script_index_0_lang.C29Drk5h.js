@@ -1,1 +1,0 @@
-import{r as e}from"./auth-ui.D5J1Gj0G.js";e();
