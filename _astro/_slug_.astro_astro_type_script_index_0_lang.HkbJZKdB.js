@@ -1,1 +1,0 @@
-import{t as e}from"./event-tickets-ui.RK0WWoBw.js";e();
