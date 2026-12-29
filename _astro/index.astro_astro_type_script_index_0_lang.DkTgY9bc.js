@@ -1,0 +1,1 @@
+import{n as e}from"./offer-ui.HnE9tshH.js";var t=document.querySelector(`[data-order-root]`);t&&e(t);

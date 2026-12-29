@@ -1,0 +1,1 @@
+import{r as e}from"./offer-ui.HnE9tshH.js";var t=document.querySelector(`[data-payment]`);t&&e(t);
